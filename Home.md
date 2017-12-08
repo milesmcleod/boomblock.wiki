@@ -1,4 +1,4 @@
-# BoomBlock - An Interactive Audio Player with ThreeJS - Design Document
+# BoomBlock - An Interactive Audio Player with ThreeJS
 
 ## Background and Overview
 
@@ -14,19 +14,19 @@ This project aims to experiment with the possible relationships between 3d javas
 
 Boomblock MVPs:
 
-- [ ] The user can activate and deactivate different parts of a multitrack audio composition that play in sync by interacting with the boomblock
+* The user can activate and deactivate different parts of a multitrack audio composition that play in sync by interacting with the boomblock
 
-- [ ] Global play, pause, mute, and reset capability
+* Global play, pause, mute, and reset capability
 
-- [ ] The surrounding ThreeJS environment reacts differently to the activation of each of the different tracks
+* The surrounding ThreeJS environment reacts differently to the activation of each of the different tracks
 
-- [ ] The main ThreeJS object (the boomblock itself) realizes a unique digital audio interface
+* The main ThreeJS object (the boomblock itself) realizes a unique digital audio interface
 
-- [ ] The user can select from several different multitrack compositions
+* The user can select from several different multitrack compositions
 
 In addition, this project will include:
 
-- [ ] A "What is going on?" modal describing the overall concept of the application
+* A "What is going on?" modal describing the overall concept of the application
 
 ## Wireframes
 
@@ -58,35 +58,35 @@ Below is a basic 2d rendering of the 3d space that will make up the world. The u
 
 ### Over the weekend:
 
-- [ ] Experiment with ThreeJS; completed web tutorial for basic ThreeJS geometry concepts
-- [ ] Begin building prototype "world"
-- [ ] Create the react application and instantiate the ThreeJS rendering
-- [ ] Install necessary NPM dependencies
+* Experiment with ThreeJS; completed web tutorial for basic ThreeJS geometry concepts
+* Begin building prototype "world"
+* Create the react application and instantiate the ThreeJS rendering
+* Install necessary NPM dependencies
 
 ### Day 1:
 
-- [ ] Learn the basics of WebAudioAPI and begin serving audio assets
-- [ ] Implement Web Audio source summing to achieve multitrack playback (see WebAudioAPI Docs part 4.1)
-- [ ] Build onClick functionality into the boomblock that triggers multitrack audio playback, and uses the GainNode functionality of the WebAudioAPI to control gain on individual tracks
-- [ ] Build global audio controls that pause, play, mute, and reset playback
+* Learn the basics of WebAudioAPI and begin serving audio assets
+* Implement Web Audio source summing to achieve multitrack playback (see WebAudioAPI Docs part 4.1)
+* Build onClick functionality into the boomblock that triggers multitrack audio playback, and uses the GainNode functionality of the WebAudioAPI to control gain on individual tracks
+* Build global audio controls that pause, play, mute, and reset playback
 
 ### Day 2:
 
-- [ ] Build out the ThreeJS world; complete drawing all static      elements, with special detail given to the boomblock.
-- [ ] Begin working in components that react to the audio. By the end of the day, the reels should spin, and tempo data should control color shifts and some moving components on the boomblock.
+* Build out the ThreeJS world; complete drawing all static      elements, with special detail given to the boomblock.
+* Begin working in components that react to the audio. By the end of the day, the reels should spin, and tempo data should control color shifts and some moving components on the boomblock.
 
 ### Day 3:
 
-- [ ] Build a dropdown from the boomblock that changes the song.
-- [ ] Time to make the world move to the beat. Buildings should sway.
+* Build a dropdown from the boomblock that changes the song.
+* Time to make the world move to the beat. Buildings should sway.
 
 ### Day 4:
 
-- [ ] Complete a satisfactory collection of ThreeJS components that react dynamically to the audio data.
-- [ ] Style the background and polish the lighting
-- [ ] Complete styling the interface and write out the About section.
+* Complete a satisfactory collection of ThreeJS components that react dynamically to the audio data.
+* Style the background and polish the lighting
+* Complete styling the interface and write out the About section.
 
 ### Bonus
 
-- [ ] Weather
-- [ ] Sun/moon that moves and corresponds with the actual time of day
+* Weather
+* Sun/moon that moves and corresponds with the actual time of day
